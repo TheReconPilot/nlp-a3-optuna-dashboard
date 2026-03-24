@@ -1048,7 +1048,7 @@ html_content = f"""<!DOCTYPE html>
 """
 
 # ── 5. Save ───────────────────────────────────────────────────────────────────
-with open("dashboard.html", "w", encoding="utf-8") as f:
+with open("index.html", "w", encoding="utf-8") as f:
     f.write(html_content)
 
-print("Saved -> dashboard.html")
+print("Saved -> index.html")
